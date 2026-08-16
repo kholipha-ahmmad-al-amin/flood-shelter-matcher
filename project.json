@@ -1,0 +1,17 @@
+{
+  "number": 454,
+  "name": "flood-shelter-matcher",
+  "title": "Flood Shelter Matcher",
+  "niche": "shelter capacity and supplies planning",
+  "target_user": "community volunteers",
+  "primary_skill": "Python scenario analysis",
+  "secondary_skills": "Matcher, validation, documentation, privacy-aware sample data",
+  "stack": "python",
+  "kind": "python",
+  "workflow": "rank candidates to needs using transparent feature overlap for shelter capacity and supplies planning.",
+  "input_data": "candidate and requirement records",
+  "expected_output": "ranked matches with explanations",
+  "uniqueness": "Domain flood-shelter addresses shelter capacity and supplies planning; workflow matcher uses a different input and output from every other domain-workflow pair.",
+  "domain_index": 46,
+  "workflow_index": 4
+}
